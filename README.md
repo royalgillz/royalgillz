@@ -236,11 +236,11 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 ## 📈 Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned issue [#1](https://github.com/royalgillz/Lumen/issues/1) in [royalgillz/Lumen](https://github.com/royalgillz/Lumen)
-2. 🔒 Closed issue [#1](https://github.com/royalgillz/Lumen/issues/1) in [royalgillz/Lumen](https://github.com/royalgillz/Lumen)
-3. 🗣 Commented on [#1](https://github.com/royalgillz/Lumen/issues/1#issuecomment-8177591636) in [royalgillz/Lumen](https://github.com/royalgillz/Lumen)
-4. ❗ Opened issue [#24531](https://github.com/JonathanGin52/JonathanGin52/issues/24531) in [JonathanGin52/JonathanGin52](https://github.com/JonathanGin52/JonathanGin52)
-5. ❗ Opened issue [#24524](https://github.com/JonathanGin52/JonathanGin52/issues/24524) in [JonathanGin52/JonathanGin52](https://github.com/JonathanGin52/JonathanGin52)
+1. 🎉 Merged PR [#2](https://github.com/royalgillz/sg-links/pull/2) in [royalgillz/sg-links](https://github.com/royalgillz/sg-links)
+2. 💪 Opened PR [#2](https://github.com/royalgillz/sg-links/pull/2) in [royalgillz/sg-links](https://github.com/royalgillz/sg-links)
+3. 🎉 Merged PR [#1](https://github.com/royalgillz/sg-links/pull/1) in [royalgillz/sg-links](https://github.com/royalgillz/sg-links)
+4. 💪 Opened PR [#1](https://github.com/royalgillz/sg-links/pull/1) in [royalgillz/sg-links](https://github.com/royalgillz/sg-links)
+5. ℹ️ Assigned issue [#1](https://github.com/royalgillz/Lumen/issues/1) in [royalgillz/Lumen](https://github.com/royalgillz/Lumen)
 <!--END_SECTION:activity-->
 
 ---
